@@ -9,6 +9,7 @@
 - `assets/css/extended/custom.css`：`.work-desc p` 的 margin 从 `0 0 10px 0` 改为 `0 0 2em 0`。
 - `layouts/partials/extend_footer.html`：Lightbox 选择器由 `.page-content img` 扩展为 `.page-content img, .work-body img`。
 - `content/about.md`：更新邮箱链接，增加精简教育与获奖经历。
+- 整理阶段仅清除 About 文件末尾多余空行，未修改已确认的文案或版式。
 - 新增 `MAINTENANCE.md` 与本日志，记录实际维护入口和发布方式。
 
 ### 清理与保留
@@ -26,7 +27,11 @@
 
 - 使用 Hugo v0.157.0+extended+withdeploy，执行 production 构建到 docs，44 个页面、4 个 aliases；构建通过。
 - 正式站点来源：`https://github.com/toitoiMon/ciana-linm.com` 的 main 分支 docs 目录。
-- Git commit、push 和 Pages 最终状态将在实际执行完成后补记，当前不提前记为已发布。
+- 发布提交：`429d93b96852f8f5d025328d1b863acae64b599f`，标题为 `Publish yuqiao work, update About and clean site maintenance structure`，已成功 push 到 `origin/main`。
+- GitHub Pages API 返回该提交 `status: built`、无错误；完成时间为 2026-12-09 17:21（Asia/Shanghai，API 为 09:21 UTC）。
+- 正式详情页 `https://ciana-linm.com/posts/yuqiao/` 返回 HTTP 200，已确认标题、法语、英语及扩展后的 Lightbox 选择器存在。
+- 本结果在部署成功后以独立文档提交补记，避免在发布前预写成功状态；该补记不改变 docs 发布产物。
+- 源文件空白检查通过；完整检查仅报告 Hugo 生成 HTML 中的尾部空格，未手工修改自动生成文件。
 
 ### 暂未处理
 

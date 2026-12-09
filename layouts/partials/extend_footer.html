@@ -35,7 +35,7 @@
   var nextBtn = document.getElementById('lb-next');
   if (!lb || !lbImg) return;
 
-  var imgs = Array.prototype.slice.call(document.querySelectorAll('.page-content img'));
+var imgs = Array.prototype.slice.call(document.querySelectorAll('.page-content img, .work-body img'));
   var currentIndex = -1;
   var zoomed = false;
 

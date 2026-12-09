@@ -152,7 +152,7 @@ h1, h2, h3, h4, h5, h6, p, a, li, span, time, blockquote, label {
   font-size: 15px;
   line-height: 1.7;
   color: var(--color-black);
-  margin: 0 0 10px 0;
+  margin: 0 0 2em 0;
   max-width: 300px;
 }
 

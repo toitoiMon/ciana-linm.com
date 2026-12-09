@@ -38,14 +38,15 @@
       <a href="{{ "posts/xuanzhen/" | relURL }}" class="vm-item"><span>七：悬针篆字形复刻</span></a>
       <a href="{{ "posts/frida/" | relURL }}" class="vm-item"><span>八：电影海报设计「弗里达」</span></a>
       <a href="{{ "posts/love-counter/" | relURL }}" class="vm-item"><span>九：组合字设计「爱」</span></a>
+      <a href="{{ "posts/yuqiao/" | relURL }}" class="vm-item"><span>十：汉字的时空观</span></a>
       <a href="{{ "posts/" | relURL }}" class="vm-item vm-see-all"><span>See All →</span></a>
     </nav>
 
     <!-- 三个装饰字形 -->
     <div class="hero-glyphs">
-      <img src="{{ "images/glyph-ai.svg" | relURL }}" alt="爱">
-      <img src="{{ "images/glyph-an.svg" | relURL }}" alt="安">
-      <img src="{{ "images/glyph-zhong.svg" | relURL }}" alt="重">
+      <a href="{{ "posts/love-counter/" | relURL }}"><img src="{{ "images/glyph-ai.svg" | relURL }}" alt="爱"></a>
+      <a href="{{ "posts/zhaozhiqian/" | relURL }}"><img src="{{ "images/glyph-an.svg" | relURL }}" alt="安"></a>
+      <a href="{{ "posts/xuanzhen/" | relURL }}"><img src="{{ "images/glyph-zhong.svg" | relURL }}" alt="重"></a>
     </div>
 
     <footer class="home-footer">
@@ -61,6 +62,7 @@
       if (!btn || !menu) return;
 
       btn.addEventListener('click', function (e) {
+        if (window.matchMedia('(max-width: 768px), (hover: none) and (pointer: coarse)').matches) return;
         e.preventDefault();
         var open = menu.classList.toggle('is-open');
         menu.setAttribute('aria-hidden', String(!open));

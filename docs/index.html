@@ -39,14 +39,15 @@
       <a href="/posts/xuanzhen/" class="vm-item"><span>七：悬针篆字形复刻</span></a>
       <a href="/posts/frida/" class="vm-item"><span>八：电影海报设计「弗里达」</span></a>
       <a href="/posts/love-counter/" class="vm-item"><span>九：组合字设计「爱」</span></a>
+      <a href="/posts/yuqiao/" class="vm-item"><span>十：汉字的时空观</span></a>
       <a href="/posts/" class="vm-item vm-see-all"><span>See All →</span></a>
     </nav>
 
     
     <div class="hero-glyphs">
-      <img src="/images/glyph-ai.svg" alt="爱">
-      <img src="/images/glyph-an.svg" alt="安">
-      <img src="/images/glyph-zhong.svg" alt="重">
+      <a href="/posts/love-counter/"><img src="/images/glyph-ai.svg" alt="爱"></a>
+      <a href="/posts/zhaozhiqian/"><img src="/images/glyph-an.svg" alt="安"></a>
+      <a href="/posts/xuanzhen/"><img src="/images/glyph-zhong.svg" alt="重"></a>
     </div>
 
     <footer class="home-footer">
@@ -62,6 +63,7 @@
       if (!btn || !menu) return;
 
       btn.addEventListener('click', function (e) {
+        if (window.matchMedia('(max-width: 768px), (hover: none) and (pointer: coarse)').matches) return;
         e.preventDefault();
         var open = menu.classList.toggle('is-open');
         menu.setAttribute('aria-hidden', String(!open));

@@ -128,8 +128,12 @@
   max-width: 1100px;
 }
 
-.hero-glyphs img {
+.hero-glyphs > a {
   width: 28%;
+}
+
+.hero-glyphs img {
+  width: 100%;
   height: auto;
   display: block;
 }
@@ -139,10 +143,12 @@
    RESPONSIVE
    ========================================================== */
 
-@media (max-width: 768px) {
+@media (max-width: 768px), (hover: none) and (pointer: coarse) {
   /* 移动端竖排目录隐藏 */
   .vertical-menu { display: none !important; }
+}
 
+@media (max-width: 768px) {
   .hero-glyphs {
     width: 90%;
     gap: 4vw;
@@ -151,10 +157,33 @@
 }
 
 @media (max-width: 480px) {
-  .hero-glyphs {
-    flex-direction: column;
-    gap: 8vh;
-    width: 60%;
+  .page-home {
+    height: auto;
+    overflow: visible;
   }
-  .hero-glyphs img { width: 100%; }
+
+  .homepage {
+    height: auto;
+    min-height: 100svh;
+    box-sizing: border-box;
+    padding: calc(var(--header-height) + 40px) 0 24px;
+  }
+
+  .hero-glyphs {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    gap: 3vh;
+    width: 34%;
+    margin: 0 auto;
+  }
+
+  .hero-glyphs > a {
+    width: 100%;
+  }
+
+  .home-footer {
+    position: static;
+    margin: 24px 20px 0;
+  }
 }
